@@ -14,6 +14,4 @@ ECE undergraduate at NIT Patna passionate about Backend Development, AI/ML, and 
 
 ## 🏆 GitHub Trophies
 ![](https://github-profile-trophy.vercel.app/?username=m-rajpoot&theme=radical&no-frame=false&no-bg=true&margin-w=4)
-[![trophy](https://vercel.app)](https://github.com/ryo-ma/github-profile-trophy)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
